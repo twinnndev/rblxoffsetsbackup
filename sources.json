@@ -1,0 +1,8 @@
+{
+  "Main": [
+    "https://offsets.ntgetwritewatch.workers.dev/offsets.json"
+  ],
+  "Backup": [
+    "https://raw.githubusercontent.com/twinnndev/rblxoffsetsbackup/refs/heads/main/backup-offsets.json"
+  ]
+}
